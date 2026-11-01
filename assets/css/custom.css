@@ -204,3 +204,20 @@
   justify-content: flex-start; /* align all lines left */
   gap: 1rem; /* optional spacing */
 }
+
+.lgx-footer-single .footer-email {
+    margin-bottom: 1.2rem;
+}
+.lgx-footer-single .footer-email a {
+    color: #efa506;
+    font-weight: 600;
+    word-break: break-word;
+}
+.lgx-footer-single .footer-email a:hover,
+.lgx-footer-single .footer-email a:focus {
+    color: #fff;
+}
+.lgx-footer-single .footer-email a:focus-visible {
+    outline: 2px solid #efa506;
+    outline-offset: 3px;
+}
